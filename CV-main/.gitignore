@@ -1,0 +1,23 @@
+# Python cache (any folder)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Office temporary lock files (e.g. ~$Report.docx)
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
